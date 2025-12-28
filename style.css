@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(asset/new_website.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    gap: 20px;
+    background: rgb(210, 255, 247);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(5, 224, 236, 0.2);
+    max-width: 900px;
+    width: 100%;
+    opacity: 0.96;
+}
+
+.leftPanel{
+    flex: 1;
+    /*padding-right: 20px;
+    border-right: 2px solid rgba(0, 0, 0, 0.1);*/
+}
+
+.rightPanel{
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    /*padding-left: 20px;*/
+}
+
+h1{
+    color: rgb(0, 214, 150);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.userInfoInput{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.addButton{
+    width: 100%;
+    padding: 12px;
+    background: rgb(73, 225, 189);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.userInfoList{
+    list-style: none;
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.userInfo-item{
+    background: rgb(10, 224, 177);
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.userInfo-text{
+    flex-grow: 1;
+}
+
+.editButton, .deleteButton, .completeButton, .saveButton{
+    margin-left: 6px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.editButton{
+    background: rgb(73, 99, 133);
+    color: white;
+}
+
+.deleteButton{
+    background: red;
+    color: white;
+}
+
+.completeButton{
+    background: green;
+    color: white;
+}
+
+.saveButton{
+    background: green;
+    color: white;
+}
+
+.completed .userInfo-text{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.designation{
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+.designationButton{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background: aqua;
+    color: black;
+    cursor: pointer;
+}
+
+.incorrectText{
+    display: none;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.userInfo-actions{
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+}
+
+.listTitle{
+    text-align: center;
+    margin-bottom: 10px;
+    color: rgb(0, 150, 120);
+}
+
+
+.container{
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+}
+
+.leftPanel{
+    width: 40%;
+}
+
+.rightPanel{
+    position: fixed;
+    right: 20px;
+    top: 7.5%;
+    width: 350px;
+    height: 85vh;         
+    background: rgb(210, 255, 247);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 8px 15px rgba(5, 224, 236, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.userInfoList{
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.designation{
+    margin-top: 10px;
+    justify-content: center;
+}
